@@ -1,0 +1,24 @@
+# ESP-IDF build output
+build/
+managed_components/
+dist/
+
+# ESP-IDF cache / tools
+.espressif/
+
+# VS Code / IDE noise
+.vscode/.browse.*
+.vscode/ipch/
+.vscode/launch.json
+.vscode/settings.json
+
+# Config backups
+sdkconfig.old
+
+# Misc
+*.log
+*.tmp
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
